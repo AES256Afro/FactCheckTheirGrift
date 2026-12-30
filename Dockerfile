@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # ffmpeg pulls the audio track out of video posts for speech-to-text.
 RUN apt-get update \
